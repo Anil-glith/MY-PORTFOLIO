@@ -1,15 +1,31 @@
-# My Portfolio Wesbite - Overview 🚀
+# My Portfolio Website - Overview 🚀
 
-![Portfolio Preview](./portfolio-preview.png)
+![Portfolio Preview](https://image2url.com/images/1765713155142-8addd430-624f-4135-b5f7-81446066c46b.png)
 
-This repository contains the open source version of my porfolio website.
-Do check it out!
+This repository contains the open source version of my portfolio website. A modern, animated portfolio built with cutting-edge web technologies featuring a 3D character, smooth animations, and an interactive user experience.
 
-## Instructions 🛠️
+## 🎨 Features
 
-I have modified the gsap club plugins with the trial plugins, but with the trial plugin you cannot host it🔴. So for Club plugins, Check out here: https://gsap.com/docs/v3/Installation/
+- **3D Character Animation** - Interactive 3D character using Three.js
+- **Smooth Animations** - GSAP-powered animations and transitions
+- **Modern UI/UX** - Responsive design with beautiful gradients and effects
+- **Interactive Sections** - About, Work, Contact, and more
+- **Performance Optimized** - Fast loading and smooth scrolling
 
-**Techstack** - React, TypeScript, GSAP, ThreeJS, WebGL, HTML, Css, JavaScript
+## 🛠️ Tech Stack
+
+- **React** - UI library
+- **TypeScript** - Type-safe development
+- **GSAP** - Animation library
+- **Three.js** - 3D graphics
+- **WebGL** - Hardware-accelerated graphics
+- **HTML, CSS, JavaScript** - Core web technologies
+
+## ⚠️ Important Note
+
+I have modified the GSAP club plugins with the trial plugins, but with the trial plugin you cannot host it 🔴. 
+
+For production deployment, you'll need GSAP Club plugins. Check out: [GSAP Installation Guide](https://gsap.com/docs/v3/Installation/)
 
 
 
