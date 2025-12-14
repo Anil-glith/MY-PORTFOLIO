@@ -1,13 +1,14 @@
 export const config = {
     developer: {
-        name: "Huzaif",
-        fullName: "Huzaif Ahmed",
+        name: "Anil Kumar Sahu",
+        fullName: "Anil Kumar Sahu",
+        heroName: "Anil",
         title: "Full Stack Developer",
         description: "Full-stack builder creating digital experiences that respect humans and scale with clarity. Accessibility is my north star."
     },
     social: {
-        github: "huzaifahmedz",
-        email: "dev.huzaif@gmail.com",
+        github: "Anil-glith",
+        email: "sahuanil4908@gmail.com",
         location: "India"
     },
     about: {
@@ -82,11 +83,12 @@ export const config = {
         }
     ],
     contact: {
-        email: "dev.huzaif@gmail.com",
-        github: "https://github.com/huzaifahmedz",
-        linkedin: "https://www.linkedin.com",
+        email: "sahuanil4908@gmail.com",
+        phone: "+91 98765 43210",
+        github: "https://github.com/Anil-glith",
+        linkedin: "https://www.linkedin.com/in/anil-sahu-476001361/",
         twitter: "https://x.com",
-        instagram: "https://www.instagram.com"
+        instagram: "https://www.instagram.com/agent_07_018/"
     },
     skills: {
         develop: {

@@ -3,9 +3,7 @@ import "./styles/Landing.css";
 import { config } from "../config";
 
 const Landing = ({ children }: PropsWithChildren) => {
-  const nameParts = config.developer.fullName.split(" ");
-  const firstName = nameParts[0] || config.developer.name;
-  const lastName = nameParts.slice(1).join(" ") || "";
+  const heroName = config.developer.heroName || config.developer.name.split(" ")[0];
 
   return (
     <>
@@ -14,9 +12,7 @@ const Landing = ({ children }: PropsWithChildren) => {
           <div className="landing-intro">
             <h2>Hello! I'm</h2>
             <h1>
-              {firstName.toUpperCase()}
-              <br />
-              {lastName && <span>{lastName.toUpperCase()}</span>}
+              {heroName.toUpperCase()}
             </h1>
           </div>
           <div className="landing-info">

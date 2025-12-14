@@ -77,9 +77,17 @@ const Scene = () => {
 
       let mouse = { x: 0, y: 0 },
         interpolation = { x: 0.1, y: 0.2 };
+      let characterPosition = { x: 0, y: 0, z: 0 };
+      let targetPosition = { x: 0, y: 0, z: 0 };
 
       const onMouseMove = (event: MouseEvent) => {
-        handleMouseMove(event, (x, y) => (mouse = { x, y }));
+        handleMouseMove(event, (x, y) => {
+          mouse = { x, y };
+          // Map cursor position to character position, keeping it centered with subtle movement
+          // Normalize to -1 to 1, then scale down for subtle movement
+          targetPosition.x = x * 0.5; // Subtle horizontal movement
+          targetPosition.y = y * 0.3; // Subtle vertical movement
+        });
       };
       let debounce: number | undefined;
       const onTouchStart = (event: TouchEvent) => {
@@ -108,6 +116,31 @@ const Scene = () => {
       }
       const animate = () => {
         requestAnimationFrame(animate);
+        
+        // Smoothly interpolate character position to follow cursor (centered with subtle movement)
+        // Only when on hero page (scrollY < 200)
+        if (character) {
+          if (window.scrollY < 200) {
+            characterPosition.x = THREE.MathUtils.lerp(
+              characterPosition.x,
+              targetPosition.x,
+              0.05
+            );
+            characterPosition.y = THREE.MathUtils.lerp(
+              characterPosition.y,
+              targetPosition.y,
+              0.05
+            );
+          } else {
+            // Return to center when scrolled away from hero
+            characterPosition.x = THREE.MathUtils.lerp(characterPosition.x, 0, 0.05);
+            characterPosition.y = THREE.MathUtils.lerp(characterPosition.y, 0, 0.05);
+          }
+          // Keep character centered but allow subtle movement
+          character.position.x = characterPosition.x;
+          character.position.y = characterPosition.y;
+        }
+        
         if (headBone) {
           handleHeadRotation(
             headBone,

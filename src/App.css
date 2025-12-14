@@ -1,5 +1,6 @@
 .section-container {
   width: 1300px;
+  padding: 50px 20px;
 }
 .title,
 .para {
@@ -8,6 +9,17 @@
   text-rendering: optimizeSpeed;
   -webkit-transform: translateZ(0);
   transform: translateZ(0);
+}
+.title {
+  letter-spacing: 2px;
+  line-height: 1.3;
+  margin-bottom: 1.5em;
+}
+.para {
+  letter-spacing: 0.8px;
+  line-height: 1.7;
+  word-spacing: 0.15em;
+  margin-bottom: 1.5em;
 }
 @media only screen and (max-width: 1600px) {
   .section-container {
